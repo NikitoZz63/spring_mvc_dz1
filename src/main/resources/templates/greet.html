@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Один из нас</title>
+
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+
+        body {
+            background:
+                    linear-gradient(135deg, #060706 0%, #0e120e 60%, #050605 100%);
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+            color: #d9d9d9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .message {
+            max-width: 520px;
+            padding: 50px;
+            background: rgba(8, 10, 8, 0.92);
+            border-left: 4px solid #5e7a3f;
+            box-shadow: 0 0 50px rgba(0, 0, 0, 0.7);
+        }
+
+        h2 {
+            margin: 0;
+            font-size: 26px;
+            font-weight: 500;
+        }
+
+        p {
+            margin-top: 24px;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #bfc5bb;
+        }
+    </style>
+</head>
+<body>
+
+<div class="message">
+    <h2 th:text="'Привет, ' + ${name} + '.'"></h2>
+    <p th:text="${message}"></p>
+</div>
+
+</body>
+</html>

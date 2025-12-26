@@ -1,4 +1,4 @@
-package springdz;
+package springWebDz;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Профиль</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: linear-gradient(180deg, #070807 0%, #0e120e 100%);
+            font-family: system-ui, sans-serif;
+            color: #dcdcdc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card {
+            padding: 40px;
+            background: rgba(10, 12, 10, 0.9);
+            border-left: 4px solid #5e7a3f;
+            min-width: 360px;
+        }
+
+        h1 {
+            margin-top: 0;
+            font-size: 22px;
+        }
+
+        p {
+            margin: 14px 0;
+            font-size: 16px;
+            color: #c3c8c3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Профиль</h1>
+
+    <p>
+        Имя:
+        <strong th:text="${profile.name}"></strong>
+    </p>
+
+    <p>
+        E-mail:
+        <strong th:text="${profile.email}"></strong>
+    </p>
+</div>
+
+</body>
+</html>
